@@ -1,10 +1,8 @@
 This page is used for how each issue in this repository is currently prioritized. Issues listed under blocked may be blocked for a variety of reasons, but mostly likely are due to the difficulty of accomplishing it.
 
-# Testing
+# In Progress
 
-[Add Ability to Inject C2 Codes into the DOL](https://github.com/NicholasMoser/GNTool/issues/14)
-
-[Remove X from Grab Break](https://github.com/NicholasMoser/GNTool/issues/25)
+[Code adjustments](https://github.com/NicholasMoser/GNTool/issues/26)
 
 # In Queue
 
