@@ -2,7 +2,7 @@ This page is used for how each issue in this repository is currently prioritized
 
 # In Progress
 
-[Add GNT4 Package Import Functionality](https://github.com/NicholasMoser/GNTool/issues/28)
+[Add GNT4 Package Import Functionality](https://github.com/NicholasMoser/GNTool/issues/28)  
 [Visualization and/or Audio que for counter hits](https://github.com/NicholasMoser/GNTool/issues/15)
 
 # In Queue
