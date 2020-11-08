@@ -2,9 +2,9 @@ This page is used for how each issue in this repository is currently prioritized
 
 # In Progress
 
-[Add option to select from more costumes](https://github.com/NicholasMoser/GNTool/issues/22)
-[Ability to load and select different SEQ files](https://github.com/NicholasMoser/GNTool/issues/24)
-[Visualization and/or Audio que for counter hits](https://github.com/NicholasMoser/GNTool/issues/15)
+- [Add option to select from more costumes](https://github.com/NicholasMoser/GNTool/issues/22)
+- [Ability to load and select different SEQ files](https://github.com/NicholasMoser/GNTool/issues/24)
+- [Visualization and/or Audio que for counter hits](https://github.com/NicholasMoser/GNTool/issues/15)
 
 # In Queue
 
