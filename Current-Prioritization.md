@@ -2,11 +2,11 @@ This page is used for how each issue in this repository is currently prioritized
 
 # In Progress
 
-- [Visualization and/or Audio cue for counter hits](https://github.com/NicholasMoser/GNTool/issues/15)
+[Improve Unlock All](https://github.com/NicholasMoser/GNTool/issues/32)
 
 # In Queue
 
-1. [Improve Unlock All](https://github.com/NicholasMoser/GNTool/issues/32)
+1. [Visualization and/or Audio cue for counter hits](https://github.com/NicholasMoser/GNTool/issues/15)
 2. [Make CPU controlled things (Naruto clone) always use a specific level](https://github.com/NicholasMoser/GNTool/issues/30)
 3. [Ability to load and select different SEQ files](https://github.com/NicholasMoser/GNTool/issues/24)
 4. [Rematch Button](https://github.com/NicholasMoser/GNTool/issues/31)
