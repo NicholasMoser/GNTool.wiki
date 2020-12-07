@@ -11,7 +11,7 @@ This page is used for how each issue in this repository is currently prioritized
 3. [Ability to load and select different SEQ files](https://github.com/NicholasMoser/GNTool/issues/24)
 4. [Rematch Button](https://github.com/NicholasMoser/GNTool/issues/31)
 5. [Select same character in 3MC](https://github.com/NicholasMoser/GNTool/issues/21)
-6 [Add option to select from more costumes](https://github.com/NicholasMoser/GNTool/issues/22)
+6. [Add option to select from more costumes](https://github.com/NicholasMoser/GNTool/issues/22)
 7. [Able to select four of the same character in 4P mode / 4 costumes](https://github.com/NicholasMoser/GNTool/issues/16)
 8. [Change default select on training](https://github.com/NicholasMoser/GNTool/issues/20)
 9. [Able to replace Karasu and Akamaru on the character select screen with other characters without affecting Kiba and Kankuro](https://github.com/NicholasMoser/GNTool/issues/23)
