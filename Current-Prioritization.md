@@ -16,14 +16,10 @@ The below two issues are currently being addressed by expanding the character se
 6. [Crisis Mode](https://github.com/NicholasMoser/GNTool/issues/36)
 7. [Button Combinations](https://github.com/NicholasMoser/GNTool/issues/42)
 
-# Potentially Done Already
-
-- [Change default select on training](https://github.com/NicholasMoser/GNTool/issues/20)
-- [Ability to access Training Mode Options during Debug](https://github.com/NicholasMoser/GNTool/issues/19)
-
 # Not Prioritized Currently
 
 - [Game registers the analog L and R, but not the digital. Possible to make it both?](https://github.com/N8cholasMoser/GNTool/issues/18)
 - [Visualization and/or Audio cue for counter hits](https://github.com/NicholasMoser/GNTool/issues/15)
 - [Character Portraits](https://github.com/NicholasMoser/GNTool/issues/40)
 - [New flags](https://github.com/NicholasMoser/GNTool/issues/38)
+- [Ability to access Training Mode Options during Debug](https://github.com/NicholasMoser/GNTool/issues/19)
