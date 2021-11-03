@@ -1,8 +1,9 @@
 This page is used for how each issue in this repository is currently prioritized. Issues listed under blocked may be blocked for a variety of reasons, but mostly likely are due to the difficulty of accomplishing it.
 
-# Testing
+# Working On
 
 Improving the parsing of existing codes.
+[Tsunade Confusion](https://github.com/NicholasMoser/GNTool/issues/60)
 
 # In Limbo
 
