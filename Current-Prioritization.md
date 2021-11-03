@@ -2,6 +2,10 @@ This page is used for how each issue in this repository is currently prioritized
 
 # Testing
 
+Improving the parsing of existing codes.
+
+# In Limbo
+
 The below two issues are currently being addressed by expanding the character select screen:  
 [Ability to load and select different SEQ files](https://github.com/NicholasMoser/GNTool/issues/24)  
 [Add option to select from more costumes](https://github.com/NicholasMoser/GNTool/issues/22)
