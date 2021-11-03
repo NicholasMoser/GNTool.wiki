@@ -2,7 +2,7 @@ This page is used for how each issue in this repository is currently prioritized
 
 # Working On
 
-Improving the parsing of existing codes.
+Improving the parsing of existing codes.  
 [Tsunade Confusion](https://github.com/NicholasMoser/GNTool/issues/60)
 
 # In Limbo
